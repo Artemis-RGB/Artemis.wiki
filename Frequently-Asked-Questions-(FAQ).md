@@ -21,7 +21,7 @@ I have reached out to Psyonix and they are looking to provide a better way and t
 Yes, just disable all the regular effects. Do note that overlays like Volume Display won't work either.
 
 ### Can I request support for a new game?
-Of course, just make an issue on GitHub. However, do keep in mind that the game has a way for us to read what's going on (League of Legends, per example, does not.) For single-player games this isn't as much of an issue. 
+Of course, just make an issue on GitHub. However, do keep in mind that the game should have a way for us to read what's going on (League of Legends, per example, does not.) For single-player games this isn't as much of an issue. 
 
 Also, we have to have access to the game.
 
