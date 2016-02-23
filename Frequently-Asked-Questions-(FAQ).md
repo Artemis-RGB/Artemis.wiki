@@ -27,3 +27,13 @@ Also, we have to have access to the game.
 
 ### The Witcher module says I have a conflicting mod, what should I do?
 Please read the instructions over here
+
+
+***
+
+## Known issues
+### My Logitech G-keys, and logos aren't being lid
+This is currently not supported by Logitech. They did tell me they are hoping to include it in the next update coming from them
+
+### The main window isn't showing
+It's probably in the system tray (near your clock). A setting to show the window in startup will be added later, sorry!
