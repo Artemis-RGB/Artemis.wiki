@@ -5,7 +5,7 @@ This is currently not supported by Logitech. They did tell me they are hoping to
 ### The main window isn't showing
 It's probably in the system tray (near your clock). A setting to show the window in startup will be added later, sorry!
 
-
+Besides that you might be missing [Visual C++ Redistributable for Visual Studio 2012 Update 4 64 bit](https://www.microsoft.com/en-au/download/confirmation.aspx?id=30679), it's required for some API's we use.
 ***
 
 ## FAQ
