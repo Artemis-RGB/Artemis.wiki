@@ -2,6 +2,12 @@
 ### My Logitech G-keys, and logos aren't being lid
 This is currently not supported by Logitech. They did tell me they are hoping to include it in the next update coming from them
 
+### I can't switch to Corsair keyboards! It switches back or is blank.
+We are aware of the issue and it is currently at the top of our priorities list, thanks for sticking with us.
+
+### Artemis crashed when trying to start an effect!
+That is probably due to an error selecting keyboards. We are aware of this issue and are working to fix it.
+
 ### The main window isn't showing
 It's probably in the system tray (near your clock). A setting to show the window in startup will be added later, sorry!
 
