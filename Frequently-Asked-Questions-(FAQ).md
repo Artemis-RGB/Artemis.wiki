@@ -8,6 +8,7 @@ It's probably in the system tray (near your clock). A setting to show the window
 
 ***
 
+## FAQ
 
 ### What does this program do?
 Artemis has two modes of operation.
