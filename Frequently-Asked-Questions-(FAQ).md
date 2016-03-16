@@ -44,4 +44,4 @@ Of course, just make an issue on GitHub. However, do keep in mind that the game 
 Also, we have to have access to the game.
 
 ### The Witcher module says I have a conflicting mod, what should I do?
-Please read the instructions over here
+[Please read the instructions over here](https://github.com/SpoinkyNL/Artemis/wiki/The-Witcher-3)
