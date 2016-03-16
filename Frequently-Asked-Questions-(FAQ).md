@@ -1,5 +1,5 @@
 ## Known issues
-### My Logitech G-keys, and logos aren't being lid
+### My Logitech G-keys, and logos aren't being lit
 This is currently not supported by Logitech. They did tell me they are hoping to include it in the next update coming from them
 
 ### I can't switch to Corsair keyboards! It switches back or is blank. [Fixed in 1.0.2]
