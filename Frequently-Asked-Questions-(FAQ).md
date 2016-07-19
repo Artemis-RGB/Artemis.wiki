@@ -2,14 +2,8 @@
 ### My Logitech G-keys, and logos aren't being lit
 This is currently not supported by Logitech. They did tell me they are hoping to include it in the next update coming from them
 
-### I can't switch to Corsair keyboards! It switches back or is blank. [Fixed in 1.0.2]
-We are aware of the issue and it is currently at the top of our priorities list, thanks for sticking with us.
-
-### Artemis crashed when trying to start an effect! [Fixed in 1.0.2]
-That is probably due to an error selecting keyboards. We are aware of this issue and are working to fix it.
-
 ### The main window isn't showing
-It's probably in the system tray (near your clock). A setting to show the window in startup will be added later, sorry!
+It's probably in the system tray (near your clock).
 
 Besides that you might be missing [Visual C++ Redistributable for Visual Studio 2012 Update 4 64 bit](https://www.microsoft.com/en-au/download/confirmation.aspx?id=30679), it's required for some API's we use.
 ***
@@ -45,3 +39,6 @@ Also, we have to have access to the game.
 
 ### The Witcher module says I have a conflicting mod, what should I do?
 [Please read the instructions over here](https://github.com/SpoinkyNL/Artemis/wiki/The-Witcher-3)
+
+### What does the Generic device type do?
+Generic devices are devices over which Artemis only has limited control. This includes most Logitech RGB gear because their SDK is very limited. You can create a generic layer and Artemis will colour all the generic devices according to that one layer. 
