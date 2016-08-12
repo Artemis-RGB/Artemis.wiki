@@ -17,4 +17,6 @@ In regular matches you can expect the following weapon names (Some don't include
 * BP_Sniper_C
 * BP_Translocator_C
 
-In the practice range, these may be different. So in order to get a reliable result, setup a condition to only contain part of the weapon name, like so: ```Player -> Weapon -> Name Contains 'FlakCannon'```
+In the practice range, these may be different. So in order to get a reliable result, setup a condition to only contain part of the weapon name, like so: 
+
+```Player -> Weapon -> Name Contains 'FlakCannon'```
