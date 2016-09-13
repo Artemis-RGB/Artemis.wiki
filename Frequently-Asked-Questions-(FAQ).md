@@ -42,3 +42,6 @@ Also, we have to have access to the game.
 
 ### What does the Generic device type do?
 Generic devices are devices over which Artemis only has limited control. This includes most Logitech RGB gear because their SDK is very limited. You can create a generic layer and Artemis will colour all the generic devices according to that one layer. 
+
+### The Overwatch profile doesn't work, what to do?
+[Please read the instructions over here](https://github.com/SpoinkyNL/Artemis/wiki/Overwatch)
