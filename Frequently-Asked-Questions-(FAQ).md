@@ -1,5 +1,3 @@
-## Known issues
-
 ### The main window isn't showing
 It's probably in the system tray (near your clock).
 
@@ -12,10 +10,8 @@ To get your old profiles back you can import them from the editor using the # **
 
 `<User folder>\Documents\Artemis\profiles\logitech-g910\<Module name>`
 
-Artemis will give a warning saying the profiles aren't ment for the G810 but they will work just fine.
-***
+Artemis will give a warning saying the profiles aren't meant for the G810 but they will work just fine.
 
-## FAQ
 
 ### What does this program do?
 Artemis has two modes of operation.
