@@ -1,0 +1,1 @@
+Welcome to the LUA section of the wiki, please pretent there's a nice intro here.
