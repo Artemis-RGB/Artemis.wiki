@@ -1,3 +1,4 @@
+### Navigation
  - [Profile](https://github.com/SpoinkyNL/Artemis/wiki/profile)
      - [Properties](https://github.com/SpoinkyNL/Artemis/wiki/profile#properties)
          - [Name](https://github.com/SpoinkyNL/Artemis/wiki/profile#name)
