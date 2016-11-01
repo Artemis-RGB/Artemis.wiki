@@ -13,3 +13,15 @@ print("Current keyboard: ".. Keyboard.Name);
 ```
 Current keyboard: K95 RGB
 ```
+
+## Functions
+### PressKeys
+Presses each letter in the provided string
+#### Syntax:
+```lua
+PressKeys(string keys);
+```
+#### Example:
+```lua
+Keyboard.PressKeys("Hello!");
+```
