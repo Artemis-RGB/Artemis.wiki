@@ -5,7 +5,7 @@ LUA introduction
 Below you can find an overview of the LUA API
  - [Profile](https://github.com/SpoinkyNL/Artemis/wiki/profile)
      - [Properties](https://github.com/SpoinkyNL/Artemis/wiki/profile#properties)
-     - [Name](https://github.com/SpoinkyNL/Artemis/wiki/profile#name)
+         - [Name](https://github.com/SpoinkyNL/Artemis/wiki/profile#name)
      - [Functions](https://github.com/SpoinkyNL/Artemis/wiki/profile#functions)
          - [GetLayers](https://github.com/SpoinkyNL/Artemis/wiki/profile#getlayers)
          - [GetLayerByName](https://github.com/SpoinkyNL/Artemis/wiki/profile#getlayerbyname)
