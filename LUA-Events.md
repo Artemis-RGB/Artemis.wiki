@@ -19,6 +19,8 @@ profile profile, profileDrawingEventArgs eventArgs
 -- This function will be called after every profile draw.
 function drawHandler(profile, eventArgs)
 	-- Put your code here
+	-- The Event Arguments are inside the eventArgs parameter, in a Windows Profile, you could do this:
+	local currentSong = eventArgs.DataModel.Spotify.SongName;
 end
 
 -- Subscribe to the event AFTER defining the function which must be subscribed.
