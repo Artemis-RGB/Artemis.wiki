@@ -9,6 +9,7 @@ For more info on how brushes are drawn, check out [WPF LinearGradientBrush](http
 * [GetSolidColorBrush](https://github.com/SpoinkyNL/Artemis/wiki/brushes#getsolidcolorbrush)
 * [GetLinearGradientBrush](https://github.com/SpoinkyNL/Artemis/wiki/brushes#getlineargradientbrush)
 * [GetRadialGradientBrush](https://github.com/SpoinkyNL/Artemis/wiki/brushes#getradialgradientbrush)
+
 ## Functions
 ### GetColor
 Creates a color using the given variables.
