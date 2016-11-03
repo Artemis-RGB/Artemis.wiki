@@ -18,6 +18,12 @@ Once you've used the Profile variable to get a layer, you can access it's proper
 | BrushType         | string  | Returns brush type of the layer.                                    | Yes | No  |
 | Brush             | brush   | Returns or sets brush of the layer.                                 | Yes | Yes |
 
+#### Example:
+```lua
+local layer = Profile.GetLayerByName("Test layer 1");
+print(layer.Name)
+```
+
 ## Functions
 ### GetLayers
 Returns all layers within the profile
