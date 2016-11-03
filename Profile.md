@@ -31,6 +31,7 @@ Test layer 1
 Test layer 2
 ```
 
+---
 ### GetLayerByName
 If found, returns the first layer with the given name
 #### Syntax:
