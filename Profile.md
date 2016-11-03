@@ -1,4 +1,5 @@
-The Profile variable lets you interact with the profile the LUA script resides in.
+The Profile variable lets you interact with the profile the LUA script resides in.  
+A profile contains a list of [layers](https://github.com/SpoinkyNL/Artemis/wiki/Layers), you can retrieve one or more layers using the functions described below.
 
 ## Properties
 | Name | Type   | Description                             | Get | Set |
