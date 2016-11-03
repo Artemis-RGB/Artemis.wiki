@@ -4,6 +4,7 @@
      - [Unreal Tournament](https://github.com/SpoinkyNL/Artemis/wiki/Unreal-Tournament)
  - [LUA overview](https://github.com/SpoinkyNL/Artemis/wiki/LUA)
      - [Profile](https://github.com/SpoinkyNL/Artemis/wiki/profile)
+     - [Layers](https://github.com/SpoinkyNL/Artemis/wiki/Layers)
      - [Keyboard](https://github.com/SpoinkyNL/Artemis/wiki/keyboard)
      - [Brushes](https://github.com/SpoinkyNL/Artemis/wiki/brushes)
      - [Events](https://github.com/SpoinkyNL/Artemis/wiki/LUA-Events)
