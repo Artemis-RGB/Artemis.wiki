@@ -59,7 +59,7 @@ Events.ProfileDrawing.add(drawHandler);
 Triggers whenever the user presses a key.
 #### Parameters
 ```lua
-profile profile, keyboard keyboard, keyPressEventArgs eventArgs
+profile profile, keyPressEventArgs eventArgs
 ```
 #### Event Arguments
 - **Key:** The key that was pressed, for a list of possible keys, see [MSDN](https://msdn.microsoft.com/en-us/library/system.windows.forms.keys(v=vs.110).aspx).
@@ -69,7 +69,7 @@ profile profile, keyboard keyboard, keyPressEventArgs eventArgs
 #### Example
 ```lua
 -- This function will be called after every key press.
-function keyHandler(profile, eventArgs)
+function keyHandler(profile, keyboard, eventArgs)
 	print("You pressed: " .. eventArgs.Key);
 end
 
