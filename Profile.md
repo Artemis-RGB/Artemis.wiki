@@ -1,8 +1,9 @@
 The Profile variable lets you interact with the profile the LUA script resides in.
 
 ## Properties
-- **Name:** Returns the name of the current profile.
-
+| Name | Type   | Description                             | Get | Set |
+|------|--------|-----------------------------------------|:---:|:---:|
+| Name | string | Returns the name of the current profile | Yes | No  |
 #### Example:
 ```lua
 print("Current profile: ".. Profile.Name);
