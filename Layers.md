@@ -46,6 +46,7 @@ Test child layer 1
 Test child layer 2
 ```
 
+---
 ### GetChildByName
 If found, returns the first child layer with the given name.
 #### Syntax:
