@@ -46,7 +46,7 @@ Test child layer 1
 Test child layer 2
 ```
 
-### GetLayerByName
+### GetChildByName
 If found, returns the first child layer with the given name.
 #### Syntax:
 ```lua
