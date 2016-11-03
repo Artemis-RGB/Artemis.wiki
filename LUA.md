@@ -26,3 +26,8 @@ Below you can find an overview of the LUA API
          - [DrawLine](https://github.com/SpoinkyNL/Artemis/wiki/Drawing#drawline)
          - [DrawRectangle](https://github.com/SpoinkyNL/Artemis/wiki/Drawing#drawrectangle)
          - [DrawText](https://github.com/SpoinkyNL/Artemis/wiki/Drawing#drawtext)
+ - [Drawing](https://github.com/SpoinkyNL/Artemis/wiki/LUA-Events)     
+     - [Events](https://github.com/SpoinkyNL/Artemis/wiki/LUA-Events#events)
+         - [ProfileUpdating](https://github.com/SpoinkyNL/Artemis/wiki/LUA-Events#profileupdating)
+         - [ProfileDrawing](https://github.com/SpoinkyNL/Artemis/wiki/LUA-Events#profiledrawing)
+         - [KeyboardKeyPressed](https://github.com/SpoinkyNL/Artemis/wiki/LUA-Events#keyboardkeypressed)
