@@ -39,8 +39,7 @@ layer GetLayerByName(string layerName);
 #### Example:
 ```lua
 local layer = Profile.GetLayerByName("Test layer 1");
-print(layer.Name)
-end
+print(layer.Name);
 ```
 #### Result:
 ```
