@@ -100,7 +100,7 @@ end
 Events.ProfileDrawing.add(drawHandler);
 ```
 #### Result:
-Drawing the rectabgle would look like this:  
+Drawing the rectangle would look like this:  
 ![Rectangle](http://i.imgur.com/NDT1lD2.png "Rectangle")
 
 ---
