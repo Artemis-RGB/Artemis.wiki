@@ -3,7 +3,7 @@ A profile contains a list of [layers](https://github.com/SpoinkyNL/Artemis/wiki/
 
 ## Properties
 | Name | Type   | Description                             | Get | Set |
-|------|--------|-----------------------------------------|:---:|:---:|
+|:-----|:-------|:----------------------------------------|:---:|:---:|
 | Name | string | Returns the name of the current profile | Yes | No  |
 
 #### Example:
