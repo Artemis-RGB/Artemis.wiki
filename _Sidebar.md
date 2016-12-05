@@ -3,6 +3,8 @@
      - [FAQ](https://github.com/SpoinkyNL/Artemis/wiki/Frequently-Asked-Questions-(FAQ))
      - [The Witcher 3](https://github.com/SpoinkyNL/Artemis/wiki/The-Witcher-3)
      - [Unreal Tournament](https://github.com/SpoinkyNL/Artemis/wiki/Unreal-Tournament)
+ - **Layers** 
+     - [Easing](https://github.com/SpoinkyNL/Artemis/wiki/Easing)
  - **LUA** 
      - [Overview](https://github.com/SpoinkyNL/Artemis/wiki/LUA)
      - [Profile](https://github.com/SpoinkyNL/Artemis/wiki/profile)
