@@ -4,6 +4,7 @@
      - [The Witcher 3](https://github.com/SpoinkyNL/Artemis/wiki/The-Witcher-3)
      - [Unreal Tournament](https://github.com/SpoinkyNL/Artemis/wiki/Unreal-Tournament)
  - **Layers** 
+     - [Dynamic properties](https://github.com/SpoinkyNL/Artemis/wiki/Dynamic-properties)
      - [Easing](https://github.com/SpoinkyNL/Artemis/wiki/Easing)
  - **LUA** 
      - [Overview](https://github.com/SpoinkyNL/Artemis/wiki/LUA)
