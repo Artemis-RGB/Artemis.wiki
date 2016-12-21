@@ -14,4 +14,3 @@
      - [Brushes](https://github.com/SpoinkyNL/Artemis/wiki/brushes)
      - [Events](https://github.com/SpoinkyNL/Artemis/wiki/LUA-Events)
      - [Drawing](https://github.com/SpoinkyNL/Artemis/wiki/Drawing)
-     - [Events](https://github.com/SpoinkyNL/Artemis/wiki/LUA-Events)
