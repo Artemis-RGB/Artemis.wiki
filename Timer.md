@@ -45,7 +45,7 @@ Removes an existing timer.
 RemoveTimer(timer timer);
 ```
 ##### Required arguments
-- **timer:** The timer to stop
+- **timer:** The timer to remove
 
 #### Example:
 ```lua
