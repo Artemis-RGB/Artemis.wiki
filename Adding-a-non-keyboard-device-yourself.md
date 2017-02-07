@@ -17,6 +17,12 @@ namespace Artemis.DeviceProviders.MyDevice
 {
     public class MyDeviceGeneric : DeviceProvider
     {
+        public MyDeviceGeneric(ILogger logger)
+        {
+            Logger = logger;
+            Type = DeviceType.Generic;
+        }
+
         public override void UpdateDevice(Bitmap bitmap)
         {
             throw new NotImplementedException();
@@ -50,6 +56,12 @@ namespace Artemis.DeviceProviders.MyDevice
     public class MyDeviceGeneric : DeviceProvider
     {
         private SerialPort _port;
+
+        public MyDeviceGeneric(ILogger logger)
+        {
+            Logger = logger;
+            Type = DeviceType.Generic;
+        }
 
         public override void UpdateDevice(Bitmap bitmap)
         {
