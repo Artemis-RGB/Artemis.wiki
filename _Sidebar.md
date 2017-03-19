@@ -15,5 +15,6 @@
      - [Events](https://github.com/SpoinkyNL/Artemis/wiki/LUA-Events)
      - [Drawing](https://github.com/SpoinkyNL/Artemis/wiki/Drawing)
      - [Timer](https://github.com/SpoinkyNL/Artemis/wiki/Timer)
+     - [Keybind](https://github.com/SpoinkyNL/Artemis/wiki/LUA-Keybinds)
  - **C#** 
      - [Adding a non-keyboard device](https://github.com/SpoinkyNL/Artemis/wiki/Adding-a-non-keyboard-device-yourself)
