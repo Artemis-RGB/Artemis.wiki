@@ -88,7 +88,7 @@ profile profile, keyPressEventArgs eventArgs
 #### Example
 ```lua
 -- This function will be called after every key press.
-function keyHandler(profile, keyboard, eventArgs)
+function keyHandler(profile, eventArgs)
 	print("You pressed: " .. eventArgs.Key);
 end
 
