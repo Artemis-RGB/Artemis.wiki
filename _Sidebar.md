@@ -7,6 +7,7 @@
      - [Dynamic properties](https://github.com/SpoinkyNL/Artemis/wiki/Dynamic-properties)
      - [Easing](https://github.com/SpoinkyNL/Artemis/wiki/Easing)
  - **LUA** 
+     - [Overview](https://github.com/SpoinkyNL/Artemis/wiki/LUA)
      - [Brushes](https://github.com/SpoinkyNL/Artemis/wiki/brushes)
      - [Drawing](https://github.com/SpoinkyNL/Artemis/wiki/Drawing)
      - [Events](https://github.com/SpoinkyNL/Artemis/wiki/LUA-Events)
@@ -14,7 +15,6 @@
      - [Keybind](https://github.com/SpoinkyNL/Artemis/wiki/LUA-Keybinds)
      - [Keyboard](https://github.com/SpoinkyNL/Artemis/wiki/keyboard)
      - [Layers](https://github.com/SpoinkyNL/Artemis/wiki/Layers)
-     - [Overview](https://github.com/SpoinkyNL/Artemis/wiki/LUA)
      - [Profile](https://github.com/SpoinkyNL/Artemis/wiki/profile)
      - [Storage](https://github.com/SpoinkyNL/Artemis/wiki/storage)
      - [Timer](https://github.com/SpoinkyNL/Artemis/wiki/Timer)
