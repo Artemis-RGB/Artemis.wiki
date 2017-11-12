@@ -3,6 +3,7 @@
      - [FAQ](https://github.com/SpoinkyNL/Artemis/wiki/Frequently-Asked-Questions-(FAQ))
      - [The Witcher 3](https://github.com/SpoinkyNL/Artemis/wiki/The-Witcher-3)
      - [Unreal Tournament](https://github.com/SpoinkyNL/Artemis/wiki/Unreal-Tournament)
+     - [F1 2017](https://github.com/SpoinkyNL/Artemis/wiki/F1-2017)
  - **Layers** 
      - [Dynamic properties](https://github.com/SpoinkyNL/Artemis/wiki/Dynamic-properties)
      - [Easing](https://github.com/SpoinkyNL/Artemis/wiki/Easing)
