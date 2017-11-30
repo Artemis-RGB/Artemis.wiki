@@ -9,7 +9,7 @@ _Note: If you don't have any mods, but you're still getting this message, look f
 
 If you wish to keep your existing mods, please follow the instructions below. Alternatively you can remove the mods Artemis reported.
 
-1. Locate the mod at **C:\ProgramData\Artemis** if it's not there, try an automated install first. Artemis places the mod here if the automatic install failed. (You can open this folder by pressing <kbd>WIN</kbd>+<kbd>R</kbd> and pasting `%ProgramData%\Artemis` into the run window.
+1. Locate the mod at **C:\ProgramData\Artemis** if it's not there, try an automated install first. Artemis places the mod here if the automatic install failed. (You can open this folder by pressing <kbd>WIN</kbd>+<kbd>R</kbd> and pasting `%ProgramData%\Artemis` into the run window.)
 2. Copy the contents of the folder to your Witcher 3 installation (the **bin** and the **mods** folder should be in the Witcher 3 root directory)
 3. Download [Script Merger](http://www.nexusmods.com/witcher3/mods/484/?) from NexusMods.
 4. Follow the instructions on the Script Merger page to resolve the conflicts.
