@@ -13,9 +13,9 @@ If you want to be sure, upload Artemis to VirusTotal or a similar website, you'l
 https://www.virustotal.com/file/916173dda13a95c56e34a34fb94f7a403de405d544fdd5f1839425eeccf4ab54/analysis/1510686630/
 https://www.virustotal.com/file/235e9ad902db500b4e063a223354caa85c826e3e51808c69ab131be509404a72/analysis/1510686808/
 
-If you are having issues please whitelist the following exe's:   
-```‪C:\Users\<username>\AppData\Local\Artemis\Update.exe```   
-```C:\Users\<username>\AppData\Local\Artemis\<app version>\Artemis.exe```   
+If you are having issues please whitelist the installation folder and main executable 
+```‪C:\Program Files\Artemis```   
+```‪C:\Program Files\Artemis\Artemis.exe```   
 
 Like so:   
 ![whitelist](https://i.imgur.com/Tkd02hd.png)
